@@ -50,10 +50,10 @@ function Contact() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="contact__intro">
+            {/* <p className="contact__intro">
               Have a project in mind or just want to connect? My inbox is always
               open — I'll get back to you as soon as possible.
-            </p>
+            </p> */}
 
             <a className="contact__detail" href={`mailto:${personalInfo.email}`}>
               <Mail size={20} />
@@ -78,7 +78,7 @@ function Contact() {
             </div>
           </motion.div>
 
-          <motion.form
+          {/* <motion.form
             className="contact__form"
             onSubmit={handleSubmit}
             initial={{ opacity: 0, x: 30 }}
@@ -133,7 +133,7 @@ function Contact() {
               This opens your email app with the message pre-filled, addressed to{' '}
               {personalInfo.email}.
             </p>
-          </motion.form>
+          </motion.form> */}
         </div>
       </div>
     </section>
